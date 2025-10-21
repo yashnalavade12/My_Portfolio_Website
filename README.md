@@ -4,9 +4,8 @@ This is the official repository for my personal portfolio website, built to show
 This site is built from the ground up using a modern, high-performance tech stack to ensure it is fast, responsive, and easy to maintain.
 
 ➡️ View the Live Site
-(Replace the link above with your deployed portfolio URL)
+my-portfolio-website-kappa-ivory.vercel.app
 
-(Replace the link above with a screenshot of your project)
 
 ✨ Features
 Responsive Design: Looks great on all devices, from mobile phones to desktops.
